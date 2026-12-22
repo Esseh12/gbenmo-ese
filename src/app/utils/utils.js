@@ -6,7 +6,7 @@ export const seo = {
 	name: 'Ese Gbenmo',
 	title: 'Ese Gbenmo — Full Stack, AI & Frontend Engineer',
 	description:
-		'Ese Gbenmo is a full stack software engineer and AI engineer building fast, accessible web apps with React, Next.js, TypeScript, Node.js and LLM APIs like Gemini and Anthropic.',
+		'Ese Gbenmo is a full stack and AI engineer with 3+ years of experience shipping payroll, HR, healthcare and AI-powered web products with Next.js, React, TypeScript, Node.js, SQL and LLM APIs like Anthropic and Gemini.',
 	jobTitles: [
 		'Full Stack Engineer',
 		'AI Engineer',
@@ -22,12 +22,20 @@ export const seo = {
 		'Tailwind CSS',
 		'Redux',
 		'React Query',
+		'Auth.js',
 		'Supabase',
 		'SQL',
+		'MongoDB',
+		'Payload CMS',
 		'Python',
+		'C',
 		'Gemini API',
 		'Anthropic API',
 		'LLM integration',
+		'Prompt design',
+		'Structured outputs',
+		'Rubric-based AI grading',
+		'Payment integration',
 		'Web accessibility',
 	],
 };
@@ -172,7 +180,7 @@ export const experiences = [
 		company: 'Salariopay',
 		companyUrl: 'https://salariopay.com',
 		description:
-			'Shipped a full-featured expense management and payment system from zero, giving employers end-to-end control over employee and vendor reimbursements — now a core operational workflow across the platform. Closed the gap between design specs and production by co-building pixel-accurate, high-performance payroll and HR interfaces with designers and backend engineers. Established the API integration patterns and responsive design conventions that now serve as the shared baseline across all user-facing features.',
+			'Shipped a full-featured expense management and payment system from zero, giving employers end-to-end control over employee and vendor reimbursements — now a core operational workflow across the platform. Shipped a drive management feature, similar to Google Drive, with a built-in AI assistant. Closed the gap between design specs and production by co-building pixel-accurate, high-performance payroll and HR interfaces with designers and backend engineers. Established the API integration patterns and responsive design conventions that now serve as the shared baseline across all user-facing features.',
 		technologies: [
 			'React',
 			'Redux',
@@ -215,6 +223,7 @@ export const experiences = [
 			'SQL',
 			'Bootstrap CSS',
 			'React',
+			'Node.js',
 		],
 	},
 ];

@@ -9,7 +9,7 @@ export default function Projects() {
 		{
 			title: 'SkillBoost Academy',
 			description:
-				'A CELPIP exam-prep platform where candidates practise Listening, Reading, Writing, and Speaking, sit full mock exams, and get AI-graded feedback. Includes band scoring, session history, and a progress dashboard that tracks performance across every module.',
+				'An AI-powered CELPIP prep platform delivering instant, rubric-calibrated feedback on Speaking, Writing, Reading, and Listening, plus full-length mock exams — now used by 5,000+ test takers across 40+ countries. I shipped the core practice modules and AI-scoring interfaces end-to-end, integrating the Anthropic API for real-time feedback in under 10 seconds.',
 			url: 'https://www.celpipskillboostacademy.com/',
 			image: '/skillboost.png',
 			alt: 'SkillBoost Academy CELPIP practice dashboard',
@@ -28,7 +28,7 @@ export default function Projects() {
 		{
 			title: 'My Auditor',
 			description:
-				'A digital audio marketplace connecting music creators with buyers seeking licensed audio assets. Features a three-tier licensing model, real-time creator analytics, and a one-time purchase model with no hidden fees or subscriptions.',
+				'A two-sided audio licensing marketplace connecting music, sound effect, and voice-over creators with content creators across countries. I built the user dashboard with a small cross-functional team, and independently built the entire creator flow, including analytics and payouts.',
 			url: 'https://www.myauditor.live',
 			image: '/auditor.png',
 			alt: 'My Auditor digital audio marketplace homepage',

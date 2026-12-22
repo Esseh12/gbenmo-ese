@@ -29,9 +29,8 @@ export default function Hero() {
 				</p>
 
 				<p className='mt-5 max-w-md text-base leading-relaxed text-ink/80 sm:text-lg'>
-					Software engineer building user-friendly, pixel-perfect web apps and
-					AI-powered products, from frontend to backend, with a strong emphasis
-					on accessibility, performance, and design detail.
+					Engineer with 3+ years shipping web apps and AI-powered products end
+					to end — from UI and APIs to databases, payments and LLM integration.
 				</p>
 
 				<div className='mt-7 flex flex-wrap gap-3'>
@@ -45,7 +44,7 @@ export default function Hero() {
 						/>
 					</a>
 					<a
-						href='/Ese_Gbenmo_Fullstack_Resume.pdf'
+						href='/Ese_Gbenmo_AI_Engineer_Resume.pdf'
 						target='_blank'
 						rel='noreferrer noopener'
 						className='brutal-btn bg-card'>

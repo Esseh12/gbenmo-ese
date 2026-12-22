@@ -62,7 +62,7 @@ export default function Experience() {
 			</ol>
 
 			<a
-				href='/Ese_Gbenmo_Fullstack_Resume.pdf'
+				href='/Ese_Gbenmo_AI_Engineer_Resume.pdf'
 				target='_blank'
 				rel='noreferrer noopener'
 				aria-label='View Full Résumé (opens in a new tab)'

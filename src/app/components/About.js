@@ -36,11 +36,11 @@ export default function About() {
 			<div className='grid gap-6 md:grid-cols-5'>
 				<div className='brutal space-y-4 bg-card p-5 leading-relaxed text-ink/85 sm:p-7 md:col-span-3'>
 					<p>
-						I’m a fullstack developer with a focus on building accessible,
-						pixel-perfect interfaces that blend thoughtful design with clean,
-						maintainable engineering. I enjoy working at the intersection of
-						design and development — turning ideas into smooth, user-centered
-						experiences.
+						I’m a full stack and AI engineer with 3+ years of experience
+						shipping web products with Next.js, React, TypeScript, Node.js and
+						SQL. I’ve built payroll, HR, healthcare and AI-powered platforms end
+						to end — from UI and APIs to databases, payments and LLM
+						integration.
 					</p>
 					<p>
 						Most recently, I built{' '}
@@ -58,9 +58,11 @@ export default function About() {
 						to bring features from concept to deployment.
 					</p>
 					<p>
-						Previously, I worked as a frontend developer at an HMO company, where
+						At Salariopay I shipped an expense management and payment system
+						from zero, plus a Google Drive–style file manager with a built-in AI
+						assistant. Before that, as a software developer at Metro Health HMO,
 						I built core internal tools used daily across multiple departments,
-						ranging from operations to customer support.
+						from operations to customer support.
 					</p>
 					<p>
 						I also take on freelance and contract work, where I partner with
